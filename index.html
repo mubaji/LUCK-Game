@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUCK Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>LUCK GAME</h1>
+        <p>Connect L - U - C - K</p>
+    </header>
+
+    <main>
+        <section class="panel">
+            <h2>Тоглоомын тохиргоо</h2>
+
+            <label for="size">Талбарын хэмжээ</label>
+            <select id="size">
+                <option value="10">10 × 10</option>
+                <option value="20">20 × 20</option>
+                <option value="30">30 × 30</option>
+            </select>
+
+            <label for="count">Тоглогчийн тоо</label>
+            <select id="count">
+                <option value="1">1 хүн + Bot</option>
+                <option value="2">2 тоглогч</option>
+                <option value="3">3 тоглогч</option>
+                <option value="4">4 тоглогч</option>
+                <option value="5">5 тоглогч</option>
+                <option value="6">6 тоглогч</option>
+            </select>
+
+            <div id="players"></div>
+
+            <div id="difficulty">
+                <label for="level">Bot түвшин</label>
+                <select id="level">
+                    <option value="easy">Easy</option>
+                    <option value="normal">Normal</option>
+                    <option value="hard">Hard</option>
+                </select>
+            </div>
+
+            <div class="controls">
+                <button id="startBtn">Эхлүүлэх</button>
+                <button id="undoBtn">Буцаах</button>
+                <button id="restartBtn">Дахин эхлэх</button>
+            </div>
+        </section>
+
+        <section class="panel game-panel">
+            <h2 id="status">Тоглоом эхлүүлнэ үү</h2>
+
+            <div class="letters">
+                <button class="letter-btn" data-letter="L">L</button>
+                <button class="letter-btn" data-letter="U">U</button>
+                <button class="letter-btn" data-letter="C">C</button>
+                <button class="letter-btn" data-letter="K">K</button>
+            </div>
+
+            <div id="boardWrap">
+                <div id="board"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>LUCK Game © 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
